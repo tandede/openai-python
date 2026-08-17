@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.1](https://github.com/openai/openai-python/compare/v3.2.0...v3.2.1) (2026-08-17)
+
+
+### Documentation
+
+* strengthen Python SDK security contribution guidance ([#3639](https://github.com/openai/openai-python/issues/3639)) ([6577709](https://github.com/openai/openai-python/commit/6577709190ae5e258d0270870f701432f67e6a3e))
+
 ## [3.2.0](https://github.com/openai/openai-python/compare/v3.1.0...v3.2.0) (2026-08-17)
 
 
